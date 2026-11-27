@@ -1,37 +1,67 @@
-<img src="./profile.jpg" width="88" height="88" alt="Hassan Ahmad" align="left" style="margin-right: 16px; border-radius: 50%;" />
+# Hassan Ahmad
 
-### Hassan Ahmad
+**Software Engineer · Full-Stack Developer**  
+Lahore, Pakistan · [hassanahmad.info](https://hassanahmad.info) · [LinkedIn](https://linkedin.com/in/hasnzahmd) · [Email](mailto:hassanahmad.6h1@gmail.com)
 
-Software Engineer · Full-Stack Developer · Lahore, Pakistan
+---
 
-<br clear="left" />
+Full-stack engineer building production SaaS across cloud, web, and AI systems. Focused on multi-tenant backends, serverless infrastructure, and shipping with cross-functional teams.
 
-Building production SaaS across cloud, web, and AI. Currently leading [MPAssist](https://www.mpassist.ai/) (Medical AI Suite · 430+ orgs · 270k+ reports). Previously on [Merit Engage](https://meritengage.com/en) (loyalty & rewards · multi-tenant microservices).
+**Current** — Leading [MPAssist](https://www.mpassist.ai/), a Medical AI Suite used by 430+ organisations with 270k+ reports generated.  
+**Previous** — [Merit Engage](https://meritengage.com/en), enterprise loyalty and rewards on a multi-tenant microservices architecture.
 
-<p>
-  <a href="https://hassanahmad.info">
-    <img src="https://img.shields.io/badge/Portfolio-hassanahmad.info-1e3a34?style=flat-square" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/hasnzahmd">
-    <img src="https://img.shields.io/badge/LinkedIn-hasnzahmd-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hassanahmad.6h1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hassanahmad.6h1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+---
 
-### Stack
+## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,nestjs,react,nextjs,redux,tailwind,postgres,redis,aws,gcp,docker,python,fastapi" alt="Tech stack" />
-</p>
+**Languages**
 
-Also: LangChain · Elasticsearch · SQS/Lambda · SAM · Prisma/Sequelize · GitHub Actions
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Focus
+**Frontend**
 
-- Multi-tenant backends & serverless pipelines  
-- AI/LLM product features (LangChain, Bedrock, OpenAI)  
-- End-to-end delivery on NestJS / Next.js / AWS / GCP  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-→ [hassanahmad.info](https://hassanahmad.info)
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Data**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Cloud & infra**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**AI / LLM**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+
+---
+
+## Selected work
+
+| Project | Role |
+| --- | --- |
+| [MPAssist](https://www.mpassist.ai/) | Lead · Medical AI Suite · serverless AWS, LangChain, multi-tenant orgs |
+| [Merit Engage](https://meritengage.com/en) | Backend · loyalty & rewards · NestJS microservices, GCP, Elasticsearch |
+
+Portfolio: **[hassanahmad.info](https://hassanahmad.info)**
