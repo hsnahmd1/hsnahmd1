@@ -11,7 +11,7 @@ Lahore, Pakistan · [hassanahmad.info](https://hassanahmad.info) · [LinkedIn](h
 
 I design and ship production SaaS that turns complex workflows into reliable product surfaces: AI documentation platforms, multi-tenant commerce and loyalty systems, and cloud backends that hold up under real usage. Strong at backend architecture, serverless and microservices delivery, LLM features in live products, and owning the path from requirements to release.
 
-Currently leading [MPAssist](https://www.mpassist.ai/) (Medical AI Suite · 430+ orgs · 270k+ reports). Previously on [Merit Engage](https://meritengage.com/en) (enterprise loyalty & rewards · multi-tenant microservices).
+Currently leading [MPAssist](https://www.mpassist.ai/) (Medical AI Suite · 430+ orgs · 270k+ reports). Previously on [Merit Engage](https://meritengage.com/en) (enterprise e-commerce & loyalty · multi-tenant microservices).
 
 ## Tech stack
 
